@@ -1,0 +1,236 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Space Mono', monospace;
+    background:hsl(185, 41%, 84%);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.logo{
+    margin-bottom:40px;
+    text-align:center;
+}
+
+.logo h1{
+    color:hsl(183, 100%, 15%);
+    letter-spacing:10px;
+    font-size:24px;
+    line-height:1.5;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+    background:white;
+    border-radius:25px;
+    padding:35px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+/* Left Section */
+
+.form-group{
+    margin-bottom:30px;
+}
+
+.form-group label{
+    display:block;
+    color:hsl(186, 14%, 43%);
+    margin-bottom:10px;
+    font-size:16px;
+}
+
+.input-box{
+    position:relative;
+}
+
+.icon{
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:hsl(184, 14%, 56%);
+    font-size:18px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 18px;
+    padding-left:45px;
+
+    border:none;
+    outline:none;
+
+    background:hsl(189, 41%, 97%);
+    border-radius:8px;
+
+    text-align:right;
+    font-size:24px;
+    font-family:'Space Mono', monospace;
+    color:hsl(183, 100%, 15%);
+}
+
+.input-box input:focus{
+    border:2px solid hsl(172, 67%, 45%);
+}
+
+/* Tip Buttons */
+
+.tip-buttons{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.tip-btn{
+    padding:15px;
+
+    border:none;
+    border-radius:8px;
+
+    background:hsl(183,100%,15%);
+    color:white;
+
+    font-size:24px;
+    font-family:'Space Mono', monospace;
+
+    cursor:pointer;
+    transition:.2s;
+}
+
+.tip-btn:hover{
+    background:hsl(172,67%,45%);
+    color:hsl(183,100%,15%);
+}
+
+#customTip{
+    border:none;
+    outline:none;
+
+    background:hsl(189,41%,97%);
+    border-radius:8px;
+
+    text-align:center;
+    font-size:22px;
+
+    font-family:'Space Mono', monospace;
+}
+
+#customTip:focus{
+    border:2px solid hsl(172,67%,45%);
+}
+
+/* Right Section */
+
+.result-section{
+    background:hsl(183,100%,15%);
+    border-radius:20px;
+
+    padding:35px;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.result{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:35px;
+}
+
+.result h3{
+    color:white;
+    font-size:16px;
+}
+
+.result p{
+    color:hsl(184,14%,56%);
+    font-size:14px;
+}
+
+.result h2{
+    color:hsl(172,67%,45%);
+    font-size:42px;
+}
+
+/* Reset Button */
+
+#reset{
+    margin-top:auto;
+
+    padding:15px;
+
+    border:none;
+    border-radius:8px;
+
+    background:hsl(172,67%,45%);
+    color:hsl(183,100%,15%);
+
+    font-size:22px;
+    font-family:'Space Mono', monospace;
+
+    cursor:pointer;
+    transition:.2s;
+}
+
+#reset:hover{
+    background:hsl(173,61%,77%);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    .container{
+        grid-template-columns:1fr;
+        padding:25px;
+    }
+
+    .tip-buttons{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .result h2{
+        font-size:32px;
+    }
+
+}
+
+@media(max-width:500px){
+
+    .tip-buttons{
+        grid-template-columns:1fr;
+    }
+
+    .input-box input{
+        font-size:20px;
+    }
+
+    .tip-btn{
+        font-size:20px;
+    }
+
+    #customTip{
+        font-size:20px;
+        padding:15px;
+    }
+
+}

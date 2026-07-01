@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <title>Frontend Mentor | Tip Calculator App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="logo">
+        <h1>SPLI<br>TTER</h1>
+    </div>
+
+    <main class="container">
+
+        <!-- Left Section -->
+        <section class="input-section">
+
+            <!-- Bill -->
+            <div class="form-group">
+                <label for="bill">Bill</label>
+
+                <div class="input-box">
+                    <span class="icon">$</span>
+                    <input
+                        type="number"
+                        id="bill"
+                        placeholder="0"
+                        min="0"
+                    >
+                </div>
+            </div>
+
+            <!-- Tip Buttons -->
+
+            <div class="form-group">
+
+                <label>Select Tip %</label>
+
+                <div class="tip-buttons">
+
+                    <button class="tip-btn" data-tip="5">5%</button>
+
+                    <button class="tip-btn" data-tip="10">10%</button>
+
+                    <button class="tip-btn" data-tip="15">15%</button>
+
+                    <button class="tip-btn" data-tip="25">25%</button>
+
+                    <button class="tip-btn" data-tip="50">50%</button>
+
+                    <input
+                        type="number"
+                        id="customTip"
+                        placeholder="Custom"
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- Number of People -->
+
+            <div class="form-group">
+
+                <label for="people">
+                    Number of People
+                </label>
+
+                <div class="input-box">
+
+                    <span class="icon">👤</span>
+
+                    <input
+                        type="number"
+                        id="people"
+                        placeholder="0"
+                        min="1"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Right Section -->
+
+        <section class="result-section">
+
+            <div class="result">
+
+                <div>
+
+                    <h3>Tip Amount</h3>
+
+                    <p>/ person</p>
+
+                </div>
+
+                <h2 id="tipAmount">$0.00</h2>
+
+            </div>
+
+            <div class="result">
+
+                <div>
+
+                    <h3>Total</h3>
+
+                    <p>/ person</p>
+
+                </div>
+
+                <h2 id="totalAmount">$0.00</h2>
+
+            </div>
+
+            <button id="reset">
+                RESET
+            </button>
+
+        </section>
+
+    </main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+  <footer class="attribution">   
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.    
+    Coded by <a href="#"> Samiat </a>. 
+  </footer>
+</body>
+</html>
